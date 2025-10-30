@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://braincalc.dpdns.org/sitemap.xml
